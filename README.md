@@ -39,4 +39,4 @@ java -cp out StudentManagementSystem
 - GUI Interface
 
 ## Author
-Your Name
+Hasini
